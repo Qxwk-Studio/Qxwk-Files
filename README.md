@@ -8,6 +8,16 @@
 
 本仓库通过 GitHub API 被 [Qxwk-Website](https://github.com/Qxwk-Studio/Qxwk-Website) 的下载中心页面动态调用，无需手动维护文件列表。上传文件到对应目录后，网站自动读取并展示。
 
+## 目录结构
+
+按网站用途分成几个根目录，改目录名需同步改 Qxwk-Website（或 Qxwk-Blog）里的路径常量：
+
+| 目录 | 网站页面 | 用途 |
+| --- | --- | --- |
+| `gallery/` | 画廊 `functions/gallery.html` | 图片按 `<作者>/<年-月>/` 分目录存放（根下直接是作者目录） |
+| `index/` | 首页照片堆叠 `index.html` | 首页轮播/堆叠展示图 |
+| `download/` | 下载中心 `resources/download.html` | 工作室 Logo 和壁纸等文件 |
+
 ## 文件命名规范
 
 - 文件名前缀支持日期格式 `YY.MM.DD`，下载中心会自动按日期倒序排列
